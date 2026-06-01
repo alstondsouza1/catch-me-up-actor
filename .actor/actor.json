@@ -1,0 +1,25 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "catch-me-up",
+    "title": "Catch Me Up",
+    "description": "Search the live web for recent information about a topic using smarter LLM-generated queries.",
+    "version": "0.0",
+    "buildTag": "latest",
+    "meta": {
+        "templateId": "ts-empty",
+        "generatedBy": "OpenAI Codex with GPT-5"
+    },
+    "dockerfile": "../Dockerfile",
+    "input": "./INPUT_SCHEMA.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "environmentVariables": {
+        "APIFY_TOKEN": "@apifyApiToken"
+    },
+    "defaultRunOptions": {
+        "memoryMbytes": 1024
+    }
+}

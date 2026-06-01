@@ -1,0 +1,11 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Catch Me Up output",
+    "properties": {
+        "dataset": {
+            "type": "string",
+            "title": "Normalized web results",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

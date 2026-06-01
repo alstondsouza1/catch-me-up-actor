@@ -1,0 +1,24 @@
+{
+    "title": "Catch Me Up Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "topic": {
+            "title": "Topic",
+            "type": "string",
+            "description": "The topic to research",
+            "editor": "textfield",
+            "prefill": "latest developments in AI search regulation"
+        },
+        "maxResults": {
+            "title": "Max Results",
+            "type": "integer",
+            "description": "Maximum number of normalized results to return",
+            "default": 5,
+            "prefill": 5,
+            "minimum": 1,
+            "maximum": 20
+        }
+    },
+    "required": ["topic"]
+}

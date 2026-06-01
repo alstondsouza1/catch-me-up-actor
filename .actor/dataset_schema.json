@@ -1,0 +1,57 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "id": { "type": "string" },
+            "platform": { "type": "string" },
+            "url": { "type": "string" },
+            "title": { "type": ["string", "null"] },
+            "text": { "type": "string" },
+            "rawMarkdown": { "type": ["string", "null"] },
+            "author": { "type": "null" },
+            "authorUrl": { "type": "null" },
+            "publishedAt": { "type": "null" },
+            "engagementScore": { "type": "number" },
+            "searchRank": { "type": "number" }
+        },
+        "required": ["id", "platform", "url", "text", "searchRank"]
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["searchRank", "title", "url", "text", "platform", "rawMarkdown"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "searchRank": {
+                        "label": "Rank",
+                        "format": "number"
+                    },
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "URL",
+                        "format": "link"
+                    },
+                    "text": {
+                        "label": "Summary text",
+                        "format": "text"
+                    },
+                    "platform": {
+                        "label": "Platform",
+                        "format": "text"
+                    },
+                    "rawMarkdown": {
+                        "label": "Raw markdown",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}
